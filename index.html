@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moto Premium | Sua próxima moto está aqui</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">MOTO<span>PREMIUM</span></div>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#motos">Motos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <button class="cart" onclick="verCarrinho()">
+        🛒 Carrinho (<span id="quantidade">0</span>)
+    </button>
+</header>
+
+<section class="hero" id="inicio">
+    <div class="hero-content">
+        <p class="tag">LIBERDADE SOBRE DUAS RODAS</p>
+        <h1>SINTA A<br>ADRENALINA.</h1>
+        <p>Encontre a moto perfeita para viver novas aventuras.</p>
+        <a href="#motos" class="btn">EXPLORAR MOTOS</a>
+    </div>
+</section>
+
+<section class="catalogo" id="motos">
+    <div class="section-title">
+        <p>NOSSO CATÁLOGO</p>
+        <h2>ENCONTRE SUA MOTO</h2>
+    </div>
+
+    <div class="filtros">
+        <input
+            type="text"
+            id="pesquisa"
+            placeholder="Pesquisar moto..."
+            oninput="filtrarMotos()"
+        >
+
+        <select id="categoria" onchange="filtrarMotos()">
+            <option value="todas">Todas as categorias</option>
+            <option value="Esportiva">Esportivas</option>
+            <option value="Street">Street</option>
+            <option value="Trail">Trail</option>
+            <option value="Custom">Custom</option>
+        </select>
+    </div>
+
+    <div class="motos-grid" id="lista-motos"></div>
+</section>
+
+<section class="sobre" id="sobre">
+    <div>
+        <p class="tag">SOBRE A EMPRESA</p>
+        <h2>PAIXÃO POR MOTOS.<br>COMPROMISSO COM VOCÊ.</h2>
+        <p>
+            Somos apaixonados por motocicletas e trabalhamos
+            para oferecer qualidade, confiança e as melhores
+            opções para quem ama liberdade.
+        </p>
+    </div>
+</section>
+
+<section class="contato" id="contato">
+    <h2>PRONTO PARA SUA PRÓXIMA AVENTURA?</h2>
+    <p>Entre em contato com nossa equipe.</p>
+    <a href="https://wa.me/5500000000000" class="btn">
+        FALE CONOSCO
+    </a>
+</section>
+
+<footer>
+    <div class="logo">MOTO<span>PREMIUM</span></div>
+    <p>© 2026 Moto Premium. Todos os direitos reservados.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
