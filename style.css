@@ -1,0 +1,294 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101010;
+    color: white;
+}
+
+header {
+    height: 80px;
+    background: #151515;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ed2929;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #ed2929;
+}
+
+.cart {
+    background: #ed2929;
+    border: none;
+    padding: 12px 18px;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.hero {
+    min-height: 570px;
+    background:
+      linear-gradient(90deg, #000 15%, transparent 100%),
+      url("https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=1800")
+      center/cover;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.tag {
+    color: #ed2929;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 7vw, 85px);
+    line-height: 1;
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    color: #ccc;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    background: #ed2929;
+    padding: 16px 25px;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #b91515;
+    transform: translateY(-3px);
+}
+
+.catalogo {
+    padding: 80px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title p {
+    color: #ed2929;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.section-title h2 {
+    font-size: 36px;
+}
+
+.filtros {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.filtros input,
+.filtros select {
+    padding: 15px;
+    background: #222;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 5px;
+    flex: 1;
+    min-width: 0;
+}
+
+.motos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.moto-card {
+    background: #1c1c1c;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.moto-card:hover {
+    transform: translateY(-7px);
+}
+
+.moto-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.moto-info {
+    padding: 22px;
+}
+
+.moto-info h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.moto-info p {
+    color: #aaa;
+    margin-bottom: 15px;
+}
+
+.preco {
+    color: #ed2929;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.comprar {
+    width: 100%;
+    padding: 13px;
+    background: #ed2929;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.comprar:hover {
+    background: #b91515;
+}
+
+.sobre {
+    background: #1c1c1c;
+    padding: 90px 12%;
+    text-align: center;
+}
+
+.sobre h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.sobre p:last-child {
+    color: #bbb;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: auto;
+}
+
+.contato {
+    padding: 80px 15px;
+    text-align: center;
+}
+
+.contato h2 {
+    margin-bottom: 15px;
+}
+
+.contato p {
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+footer {
+    background: #080808;
+    padding: 35px;
+    text-align: center;
+}
+
+footer p {
+    color: #888;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+@media (max-width: 850px) {
+    header {
+        padding: 15px 5%;
+        height: auto;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    .motos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .motos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filtros {
+        flex-direction: column;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+
+    .section-title h2 {
+        font-size: 27px;
+    }
+
+    .sobre h2 {
+        font-size: 27px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+}
